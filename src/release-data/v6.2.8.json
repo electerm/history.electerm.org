@@ -1,0 +1,313 @@
+{
+  "version": "v6.2.8",
+  "date": "2026-12-04",
+  "body": "### Major updates\n\n- Settings redesign: More organized and user-friendly layout for settings pages with improved navigation and clear sections, support search and edit with JSON editor\n- SSH: open a new tab on the same connection(tab context menu), no need enter MFA again\n- Add Alt+1–9 shortcuts to switch tabs\n\n### New features/UI/Updates\n\n- Terminal: add a setting to preserve scrollback when the screen is cleared\n- AI agent: support editing bookmarks(for example, batch editing bookmarks)\n- MCP: reuse the saved server API key on autorun\n- Use Electron's native system locale across desktop platforms, so the app language follows the OS\n- Support Ukrainian language by @ArtikTheOnlyOne (#4897)\n\n### Bug fixes\n\n- Fix Windows upgrade failure (#4883)\n- Fix maximized window state not restored on startup on Windows\n- Fix shortcut recording and quick command dispatch\n- Fix SSH agent identity selection and stale bookmark credentials\n- Fix failed shell integration marked as injected on suppression timeout\n- Fix stale UI chunks when switching between electerm builds(avoid error import chunks issue)\n\n-----\n\n### 重大更新\n\n- 设置界面重构：设置页面布局更清晰、更易用，改进导航和分区，支持搜索和 JSON 编辑器编辑\n- SSH：支持在同一连接上打开新标签页（标签页右键菜单），无需再次输入 MFA\n- 新增 Alt+1–9 快捷键切换标签页\n\n### 新功能/界面/更新\n\n- 终端：新增清屏时保留滚动历史的设置\n- AI Agent：支持编辑书签(比如批量编辑书签)\n- MCP：自动运行时复用已保存的服务器 API 密钥\n- 桌面全平台改用 Electron 原生系统语言检测，界面语言跟随系统\n- 支持乌克兰语 by @ArtikTheOnlyOne (#4897)\n\n### 问题修复\n\n- 修复 Windows 升级失败的问题 (#4883)\n- 修复 Windows 上启动时未恢复最大化窗口状态的问题\n- 修复快捷键录制和快捷命令分发的问题\n- 修复 SSH agent 身份选择和书签凭据过期的问题\n- 修复 shell 集成在抑制超时失败时仍被标记为已注入的问题\n- 修复切换 electerm 构建版本后界面资源过期导致的问题（避免加载 chunks 出错）\n\n-------\n\nDownload下载: [https://electerm.org](https://electerm.org)",
+  "assets": [
+    {
+      "name": "electerm-6.2.8-linux-aarch64-legacy.rpm",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-aarch64-legacy.rpm",
+      "size": 63305376,
+      "type": "application/x-redhat-package-manager"
+    },
+    {
+      "name": "electerm-6.2.8-linux-aarch64.rpm",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-aarch64.rpm",
+      "size": 63404425,
+      "type": "application/x-redhat-package-manager"
+    },
+    {
+      "name": "electerm-6.2.8-linux-amd64-legacy.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-amd64-legacy.deb",
+      "size": 75407580,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-amd64.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-amd64.deb",
+      "size": 103643260,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-amd64.snap",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-amd64.snap",
+      "size": 112549888,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-arm64-legacy.AppImage",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64-legacy.AppImage",
+      "size": 96445148,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-arm64-legacy.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64-legacy.deb",
+      "size": 71322232,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-arm64-legacy.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64-legacy.tar.gz",
+      "size": 91265326,
+      "type": "application/gzip"
+    },
+    {
+      "name": "electerm-6.2.8-linux-arm64.AppImage",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64.AppImage",
+      "size": 96691329,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-arm64.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64.deb",
+      "size": 71468728,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-arm64.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-arm64.tar.gz",
+      "size": 91495023,
+      "type": "application/gzip"
+    },
+    {
+      "name": "electerm-6.2.8-linux-armv7l-legacy.AppImage",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l-legacy.AppImage",
+      "size": 84647767,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-armv7l-legacy.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l-legacy.deb",
+      "size": 67708016,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-armv7l-legacy.rpm",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l-legacy.rpm",
+      "size": 61011780,
+      "type": "application/x-redhat-package-manager"
+    },
+    {
+      "name": "electerm-6.2.8-linux-armv7l-legacy.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l-legacy.tar.gz",
+      "size": 81333093,
+      "type": "application/gzip"
+    },
+    {
+      "name": "electerm-6.2.8-linux-armv7l.AppImage",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l.AppImage",
+      "size": 84897934,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-armv7l.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l.deb",
+      "size": 67855036,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-armv7l.rpm",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l.rpm",
+      "size": 61091229,
+      "type": "application/x-redhat-package-manager"
+    },
+    {
+      "name": "electerm-6.2.8-linux-armv7l.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-armv7l.tar.gz",
+      "size": 81562886,
+      "type": "application/gzip"
+    },
+    {
+      "name": "electerm-6.2.8-linux-loong64-legacy.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loong64-legacy.deb",
+      "size": 153680796,
+      "type": "application/x-debian-package"
+    },
+    {
+      "name": "electerm-6.2.8-linux-loong64-legacy.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loong64-legacy.tar.gz",
+      "size": 153223946,
+      "type": "application/x-gtar"
+    },
+    {
+      "name": "electerm-6.2.8-linux-loong64.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loong64.deb",
+      "size": 96569600,
+      "type": "application/x-debian-package"
+    },
+    {
+      "name": "electerm-6.2.8-linux-loong64.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loong64.tar.gz",
+      "size": 131442368,
+      "type": "application/x-gtar"
+    },
+    {
+      "name": "electerm-6.2.8-linux-loongarch64-legacy.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loongarch64-legacy.deb",
+      "size": 153680064,
+      "type": "application/x-debian-package"
+    },
+    {
+      "name": "electerm-6.2.8-linux-loongarch64.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-loongarch64.deb",
+      "size": 96569460,
+      "type": "application/x-debian-package"
+    },
+    {
+      "name": "electerm-6.2.8-linux-ppc64el.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-ppc64el.deb",
+      "size": 109037950,
+      "type": "application/x-debian-package"
+    },
+    {
+      "name": "electerm-6.2.8-linux-ppc64le.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-ppc64le.tar.gz",
+      "size": 149184091,
+      "type": "application/x-gtar"
+    },
+    {
+      "name": "electerm-6.2.8-linux-riscv64.deb",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-riscv64.deb",
+      "size": 110740296,
+      "type": "application/x-debian-package"
+    },
+    {
+      "name": "electerm-6.2.8-linux-riscv64.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-riscv64.tar.gz",
+      "size": 141290049,
+      "type": "application/x-gtar"
+    },
+    {
+      "name": "electerm-6.2.8-linux-x64-legacy.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x64-legacy.tar.gz",
+      "size": 90906944,
+      "type": "application/gzip"
+    },
+    {
+      "name": "electerm-6.2.8-linux-x64.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x64.tar.gz",
+      "size": 125037071,
+      "type": "application/gzip"
+    },
+    {
+      "name": "electerm-6.2.8-linux-x86_64-legacy.AppImage",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x86_64-legacy.AppImage",
+      "size": 95796268,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-x86_64-legacy.rpm",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x86_64-legacy.rpm",
+      "size": 67207212,
+      "type": "application/x-redhat-package-manager"
+    },
+    {
+      "name": "electerm-6.2.8-linux-x86_64.AppImage",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x86_64.AppImage",
+      "size": 131496102,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-linux-x86_64.rpm",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-linux-x86_64.rpm",
+      "size": 92479349,
+      "type": "application/x-redhat-package-manager"
+    },
+    {
+      "name": "electerm-6.2.8-mac-arm64.dmg",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac-arm64.dmg",
+      "size": 124649517,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-mac-arm64.dmg.blockmap",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac-arm64.dmg.blockmap",
+      "size": 133114,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-mac-x64.dmg",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac-x64.dmg",
+      "size": 129975751,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-mac-x64.dmg.blockmap",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac-x64.dmg.blockmap",
+      "size": 136686,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-mac10-x64.dmg",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac10-x64.dmg",
+      "size": 93649380,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-mac10-x64.dmg.blockmap",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac10-x64.dmg.blockmap",
+      "size": 99966,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-win-arm64-installer.exe",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-arm64-installer.exe",
+      "size": 114768845,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-win-arm64-installer.exe.blockmap",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-arm64-installer.exe.blockmap",
+      "size": 121416,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-win-arm64.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-arm64.tar.gz",
+      "size": 150917930,
+      "type": "application/gzip"
+    },
+    {
+      "name": "electerm-6.2.8-win-x64-installer.exe",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64-installer.exe",
+      "size": 120361531,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-win-x64-installer.exe.blockmap",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64-installer.exe.blockmap",
+      "size": 127074,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-win-x64-loose.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64-loose.tar.gz",
+      "size": 152838201,
+      "type": "application/gzip"
+    },
+    {
+      "name": "electerm-6.2.8-win-x64-portable.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64-portable.tar.gz",
+      "size": 152857452,
+      "type": "application/gzip"
+    },
+    {
+      "name": "electerm-6.2.8-win-x64.appx",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64.appx",
+      "size": 176851233,
+      "type": "application/octet-stream"
+    },
+    {
+      "name": "electerm-6.2.8-win-x64.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win-x64.tar.gz",
+      "size": 152857476,
+      "type": "application/gzip"
+    },
+    {
+      "name": "electerm-6.2.8-win7.tar.gz",
+      "url": "https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-win7.tar.gz",
+      "size": 98595210,
+      "type": "application/gzip"
+    }
+  ]
+}
