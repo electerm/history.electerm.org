@@ -1,0 +1,29 @@
+{
+  "version": "v6.3.6",
+  "assets": [
+    {
+      "name": "electerm-android-arm64-v8a-6.3.6.apk",
+      "url": "https://github.com/electerm/electerm-android/releases/download/v6.3.6/electerm-android-arm64-v8a-6.3.6.apk",
+      "size": 60344406,
+      "type": "application/vnd.android.package-archive"
+    },
+    {
+      "name": "electerm-android-armeabi-v7a-6.3.6.apk",
+      "url": "https://github.com/electerm/electerm-android/releases/download/v6.3.6/electerm-android-armeabi-v7a-6.3.6.apk",
+      "size": 56150324,
+      "type": "application/vnd.android.package-archive"
+    },
+    {
+      "name": "electerm-android-universal-6.3.6.apk",
+      "url": "https://github.com/electerm/electerm-android/releases/download/v6.3.6/electerm-android-universal-6.3.6.apk",
+      "size": 163588371,
+      "type": "application/vnd.android.package-archive"
+    },
+    {
+      "name": "electerm-android-x86_64-6.3.6.apk",
+      "url": "https://github.com/electerm/electerm-android/releases/download/v6.3.6/electerm-android-x86_64-6.3.6.apk",
+      "size": 64956229,
+      "type": "application/vnd.android.package-archive"
+    }
+  ]
+}
